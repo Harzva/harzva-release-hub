@@ -297,42 +297,42 @@
           "name": "desktop-plugin-catalog-algorithm-lab.json",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-algorithm-lab.json",
           "size": 18316,
-          "downloadCount": 13,
+          "downloadCount": 27,
           "contentType": "application/json"
         },
         {
           "name": "desktop-plugin-catalog-botbar.json",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-botbar.json",
           "size": 3658,
-          "downloadCount": 13,
+          "downloadCount": 28,
           "contentType": "application/json"
         },
         {
           "name": "desktop-plugin-catalog-mac-computer.json",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-mac-computer.json",
           "size": 5310,
-          "downloadCount": 13,
+          "downloadCount": 27,
           "contentType": "application/json"
         },
         {
           "name": "desktop-plugin-catalog-nas.json",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-nas.json",
           "size": 4844,
-          "downloadCount": 12,
+          "downloadCount": 27,
           "contentType": "application/json"
         },
         {
           "name": "desktop-plugin-catalog-openscreen.json",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-openscreen.json",
           "size": 2888,
-          "downloadCount": 12,
+          "downloadCount": 26,
           "contentType": "application/json"
         },
         {
           "name": "desktop-plugin-catalog.json",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog.json",
           "size": 85612,
-          "downloadCount": 11,
+          "downloadCount": 26,
           "contentType": "application/json"
         },
         {
@@ -528,7 +528,7 @@
           "name": "dsh-agent-project-sync-0.1.0.tgz",
           "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
           "size": 14057,
-          "downloadCount": 6085,
+          "downloadCount": 6112,
           "contentType": "application/x-gtar"
         }
       ]
@@ -573,7 +573,7 @@
           "name": "dsh-cli-store-0.3.0.tgz",
           "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
           "size": 24798,
-          "downloadCount": 5892,
+          "downloadCount": 5922,
           "contentType": "application/x-gtar"
         }
       ]
@@ -618,7 +618,7 @@
           "name": "dsh-control-plane-0.1.0.tgz",
           "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
           "size": 106806,
-          "downloadCount": 5217,
+          "downloadCount": 5245,
           "contentType": "application/x-gtar"
         }
       ]
@@ -877,7 +877,7 @@
           "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
           "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
           "size": 21393,
-          "downloadCount": 5604,
+          "downloadCount": 5632,
           "contentType": "application/x-gtar"
         }
       ]
@@ -967,7 +967,7 @@
           "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
           "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
           "size": 21023,
-          "downloadCount": 6137,
+          "downloadCount": 6166,
           "contentType": "application/x-gtar"
         }
       ]
@@ -1156,7 +1156,7 @@
           "name": "gitmarket-android-experimental.apk",
           "url": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-android-experimental.apk",
           "size": 15680751,
-          "downloadCount": 13,
+          "downloadCount": 14,
           "contentType": "application/vnd.android.package-archive"
         },
         {
@@ -1257,7 +1257,7 @@
     "primaryLanguage": {
       "name": "TypeScript"
     },
-    "pushedAt": "2026-12-05T08:10:11Z",
+    "pushedAt": "2026-12-06T07:55:32Z",
     "updatedAt": "2026-12-05T11:06:31Z",
     "createdAt": "2026-04-01T03:55:26Z",
     "defaultBranchRef": {
