@@ -528,7 +528,7 @@
           "name": "dsh-agent-project-sync-0.1.0.tgz",
           "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
           "size": 14057,
-          "downloadCount": 6201,
+          "downloadCount": 6231,
           "contentType": "application/x-gtar"
         }
       ]
@@ -573,7 +573,7 @@
           "name": "dsh-cli-store-0.3.0.tgz",
           "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
           "size": 24798,
-          "downloadCount": 6012,
+          "downloadCount": 6042,
           "contentType": "application/x-gtar"
         }
       ]
@@ -618,7 +618,7 @@
           "name": "dsh-control-plane-0.1.0.tgz",
           "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
           "size": 106806,
-          "downloadCount": 5334,
+          "downloadCount": 5364,
           "contentType": "application/x-gtar"
         }
       ]
@@ -877,7 +877,7 @@
           "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
           "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
           "size": 21393,
-          "downloadCount": 5721,
+          "downloadCount": 5751,
           "contentType": "application/x-gtar"
         }
       ]
@@ -967,7 +967,7 @@
           "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
           "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
           "size": 21023,
-          "downloadCount": 6255,
+          "downloadCount": 6285,
           "contentType": "application/x-gtar"
         }
       ]
@@ -1079,7 +1079,7 @@
     "primaryLanguage": {
       "name": "Swift"
     },
-    "pushedAt": "2026-12-09T15:52:45Z",
+    "pushedAt": "2026-12-10T17:03:57Z",
     "updatedAt": "2026-12-06T17:59:07Z",
     "createdAt": "2026-12-06T17:57:51Z",
     "defaultBranchRef": {
@@ -1110,25 +1110,32 @@
       "httpsEnforced": true
     },
     "latestRelease": {
-      "name": "EdgeDeck v0.4.0",
-      "tagName": "v0.4.0",
-      "url": "https://github.com/Harzva/EdgeDeck/releases/tag/v0.4.0",
-      "publishedAt": "2026-12-06T17:59:39Z",
+      "name": "EdgeDeck v0.9.2",
+      "tagName": "v0.9.2",
+      "url": "https://github.com/Harzva/EdgeDeck/releases/tag/v0.9.2",
+      "publishedAt": "2026-12-10T02:25:39Z",
       "prerelease": false,
       "draft": false,
       "assets": [
         {
-          "name": "EdgeDeck-v0.4.0-macOS-arm64.zip",
-          "url": "https://github.com/Harzva/EdgeDeck/releases/download/v0.4.0/EdgeDeck-v0.4.0-macOS-arm64.zip",
-          "size": 3716405,
+          "name": "EdgeDeck-0.9.2.dmg",
+          "url": "https://github.com/Harzva/EdgeDeck/releases/download/v0.9.2/EdgeDeck-0.9.2.dmg",
+          "size": 25402103,
+          "downloadCount": 1,
+          "contentType": "application/x-apple-diskimage"
+        },
+        {
+          "name": "EdgeDeck-0.9.2.zip",
+          "url": "https://github.com/Harzva/EdgeDeck/releases/download/v0.9.2/EdgeDeck-0.9.2.zip",
+          "size": 21512151,
           "downloadCount": 2,
           "contentType": "application/zip"
         },
         {
           "name": "SHA256SUMS.txt",
-          "url": "https://github.com/Harzva/EdgeDeck/releases/download/v0.4.0/SHA256SUMS.txt",
-          "size": 98,
-          "downloadCount": 1,
+          "url": "https://github.com/Harzva/EdgeDeck/releases/download/v0.9.2/SHA256SUMS.txt",
+          "size": 170,
+          "downloadCount": 2,
           "contentType": "text/plain; charset=utf-8"
         }
       ]
@@ -1323,7 +1330,7 @@
     "primaryLanguage": {
       "name": "TypeScript"
     },
-    "pushedAt": "2026-12-09T11:47:20Z",
+    "pushedAt": "2026-12-10T14:40:03Z",
     "updatedAt": "2026-12-07T08:10:42Z",
     "createdAt": "2026-04-01T03:55:26Z",
     "defaultBranchRef": {
