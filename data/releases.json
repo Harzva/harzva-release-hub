@@ -256,7 +256,7 @@
           "name": "SHA256SUMS",
           "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/SHA256SUMS",
           "size": 94,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "contentType": "application/octet-stream"
         }
       ]
@@ -297,56 +297,56 @@
           "name": "desktop-plugin-catalog-algorithm-lab.json",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-algorithm-lab.json",
           "size": 18316,
-          "downloadCount": 0,
+          "downloadCount": 13,
           "contentType": "application/json"
         },
         {
           "name": "desktop-plugin-catalog-botbar.json",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-botbar.json",
           "size": 3658,
-          "downloadCount": 0,
+          "downloadCount": 17,
           "contentType": "application/json"
         },
         {
           "name": "desktop-plugin-catalog-mac-computer.json",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-mac-computer.json",
           "size": 5310,
-          "downloadCount": 0,
+          "downloadCount": 16,
           "contentType": "application/json"
         },
         {
           "name": "desktop-plugin-catalog-n8n.json",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-n8n.json",
           "size": 1651,
-          "downloadCount": 1,
+          "downloadCount": 9,
           "contentType": "application/json"
         },
         {
           "name": "desktop-plugin-catalog-nas.json",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-nas.json",
           "size": 4844,
-          "downloadCount": 0,
+          "downloadCount": 20,
           "contentType": "application/json"
         },
         {
           "name": "desktop-plugin-catalog-openscreen.json",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-openscreen.json",
           "size": 2888,
-          "downloadCount": 0,
+          "downloadCount": 15,
           "contentType": "application/json"
         },
         {
           "name": "desktop-plugin-catalog-optional.json",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-optional.json",
           "size": 62176,
-          "downloadCount": 1,
+          "downloadCount": 10,
           "contentType": "application/json"
         },
         {
           "name": "desktop-plugin-catalog.json",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog.json",
           "size": 93314,
-          "downloadCount": 1,
+          "downloadCount": 22,
           "contentType": "application/json"
         },
         {
@@ -514,7 +514,7 @@
           "name": "SHA256SUMS.txt",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/SHA256SUMS.txt",
           "size": 3120,
-          "downloadCount": 1,
+          "downloadCount": 2,
           "contentType": "text/plain; charset=utf-8"
         }
       ]
@@ -605,7 +605,7 @@
           "name": "dsh-agent-project-sync-0.1.0.tgz",
           "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
           "size": 14057,
-          "downloadCount": 6344,
+          "downloadCount": 6366,
           "contentType": "application/x-gtar"
         }
       ]
@@ -650,7 +650,7 @@
           "name": "dsh-cli-store-0.3.0.tgz",
           "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
           "size": 24798,
-          "downloadCount": 6153,
+          "downloadCount": 6175,
           "contentType": "application/x-gtar"
         }
       ]
@@ -695,7 +695,7 @@
           "name": "dsh-control-plane-0.1.0.tgz",
           "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
           "size": 106806,
-          "downloadCount": 5476,
+          "downloadCount": 5498,
           "contentType": "application/x-gtar"
         }
       ]
@@ -954,7 +954,7 @@
           "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
           "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
           "size": 21393,
-          "downloadCount": 5863,
+          "downloadCount": 5885,
           "contentType": "application/x-gtar"
         }
       ]
@@ -1044,7 +1044,7 @@
           "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
           "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
           "size": 21023,
-          "downloadCount": 6399,
+          "downloadCount": 6421,
           "contentType": "application/x-gtar"
         }
       ]
@@ -1198,7 +1198,7 @@
           "name": "appcast.xml",
           "url": "https://github.com/Harzva/EdgeDeck/releases/download/v0.9.6/appcast.xml",
           "size": 1071,
-          "downloadCount": 7,
+          "downloadCount": 8,
           "contentType": "application/octet-stream"
         },
         {
@@ -1414,15 +1414,15 @@
     "primaryLanguage": {
       "name": "TypeScript"
     },
-    "pushedAt": "2026-12-14T14:38:06Z",
-    "updatedAt": "2026-12-07T08:10:42Z",
+    "pushedAt": "2026-12-15T19:43:01Z",
+    "updatedAt": "2026-12-15T07:05:27Z",
     "createdAt": "2026-04-01T03:55:26Z",
     "defaultBranchRef": {
       "name": "main"
     },
     "homepageUrl": "",
-    "stargazerCount": 60,
-    "forkCount": 8,
+    "stargazerCount": 48,
+    "forkCount": 7,
     "repositoryTopics": [
       "agent-loop",
       "ai-coding",
@@ -1511,13 +1511,13 @@
       "name": "Dart"
     },
     "pushedAt": "2026-11-07T03:47:05Z",
-    "updatedAt": "2026-10-22T02:39:36Z",
+    "updatedAt": "2026-12-15T05:21:01Z",
     "createdAt": "2026-05-12T08:19:17Z",
     "defaultBranchRef": {
       "name": "main"
     },
     "homepageUrl": "",
-    "stargazerCount": 29,
+    "stargazerCount": 28,
     "forkCount": 2,
     "repositoryTopics": [],
     "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/mobilecode",
