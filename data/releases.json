@@ -235,7 +235,7 @@
           "name": "AUDIT-REPORT.md",
           "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/AUDIT-REPORT.md",
           "size": 4004,
-          "downloadCount": 3,
+          "downloadCount": 4,
           "contentType": "application/octet-stream"
         },
         {
@@ -346,7 +346,7 @@
           "name": "desktop-plugin-catalog.json",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog.json",
           "size": 93314,
-          "downloadCount": 23,
+          "downloadCount": 26,
           "contentType": "application/json"
         },
         {
@@ -621,6 +621,63 @@
     }
   },
   {
+    "name": "dot-autoloop",
+    "nameWithOwner": "Harzva/dot-autoloop",
+    "url": "https://github.com/Harzva/dot-autoloop",
+    "description": "DotCrew（核心引擎 Dot AutoLoop）：围绕 Dot 的本机智能体协作班底——既当总指挥调度 Codex/CodeBuddy/Python，也自带模型执行与复核；含 12 场景、Spider 插件、跨账号交接实录。",
+    "isPrivate": false,
+    "isArchived": false,
+    "isFork": false,
+    "primaryLanguage": {
+      "name": "Swift"
+    },
+    "pushedAt": "2026-12-24T07:48:27Z",
+    "updatedAt": "2026-12-24T04:10:35Z",
+    "createdAt": "2026-12-22T23:56:29Z",
+    "defaultBranchRef": {
+      "name": "main"
+    },
+    "homepageUrl": "https://harzva.github.io/dot-autoloop/story.html",
+    "stargazerCount": 0,
+    "forkCount": 0,
+    "repositoryTopics": [],
+    "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/dot-autoloop",
+    "pages": {
+      "enabled": true,
+      "url": "https://harzva.github.io/dot-autoloop/",
+      "status": "built",
+      "source": {
+        "branch": "main",
+        "path": "/"
+      },
+      "httpsEnforced": true
+    },
+    "latestRelease": {
+      "name": "DotCrew.app dotcrew-v0.2.1",
+      "tagName": "dotcrew-v0.2.1",
+      "url": "https://github.com/Harzva/dot-autoloop/releases/tag/dotcrew-v0.2.1",
+      "publishedAt": "2026-12-24T07:50:38Z",
+      "prerelease": false,
+      "draft": false,
+      "assets": [
+        {
+          "name": "DotCrew-dotcrew-v0.2.1-macos.zip",
+          "url": "https://github.com/Harzva/dot-autoloop/releases/download/dotcrew-v0.2.1/DotCrew-dotcrew-v0.2.1-macos.zip",
+          "size": 2365550,
+          "downloadCount": 1,
+          "contentType": "application/zip"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/Harzva/dot-autoloop/releases/download/dotcrew-v0.2.1/SHA256SUMS.txt",
+          "size": 99,
+          "downloadCount": 1,
+          "contentType": "text/plain; charset=utf-8"
+        }
+      ]
+    }
+  },
+  {
     "name": "dsh-agent-project-sync",
     "nameWithOwner": "Harzva/dsh-agent-project-sync",
     "url": "https://github.com/Harzva/dsh-agent-project-sync",
@@ -662,7 +719,7 @@
           "name": "dsh-agent-project-sync-0.1.0.tgz",
           "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
           "size": 14057,
-          "downloadCount": 6568,
+          "downloadCount": 6600,
           "contentType": "application/x-gtar"
         }
       ]
@@ -707,7 +764,7 @@
           "name": "dsh-cli-store-0.3.0.tgz",
           "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
           "size": 24798,
-          "downloadCount": 6364,
+          "downloadCount": 6395,
           "contentType": "application/x-gtar"
         }
       ]
@@ -752,7 +809,7 @@
           "name": "dsh-control-plane-0.1.0.tgz",
           "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
           "size": 106806,
-          "downloadCount": 5687,
+          "downloadCount": 5716,
           "contentType": "application/x-gtar"
         }
       ]
@@ -1011,7 +1068,7 @@
           "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
           "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
           "size": 21393,
-          "downloadCount": 6076,
+          "downloadCount": 6105,
           "contentType": "application/x-gtar"
         }
       ]
@@ -1101,7 +1158,7 @@
           "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
           "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
           "size": 21023,
-          "downloadCount": 6613,
+          "downloadCount": 6643,
           "contentType": "application/x-gtar"
         }
       ]
@@ -1255,7 +1312,7 @@
           "name": "appcast.xml",
           "url": "https://github.com/Harzva/EdgeDeck/releases/download/v0.9.6/appcast.xml",
           "size": 1071,
-          "downloadCount": 12,
+          "downloadCount": 13,
           "contentType": "application/octet-stream"
         },
         {
@@ -1471,7 +1528,7 @@
     "primaryLanguage": {
       "name": "TypeScript"
     },
-    "pushedAt": "2026-12-23T06:21:24Z",
+    "pushedAt": "2026-12-24T06:30:17Z",
     "updatedAt": "2026-12-19T01:01:32Z",
     "createdAt": "2026-04-01T03:55:26Z",
     "defaultBranchRef": {
